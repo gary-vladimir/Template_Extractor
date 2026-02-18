@@ -25,7 +25,7 @@ The app should be smart enough to detect all text elements present in the origin
 
 From that reconstructed template, creators could:
 
-Replace the original clips with their own footage, automatically preserving timing and transitions,
+Replace the original clips with their own footage, automatically preserving timing and transitions. If the original clip was horizontal, the new clip should be horizontal as well. If the original clip was vertical, the new clip should be vertical as well. If you are trying to replace a clip, and that clip last for example 5 seconds, and the clip you are trying to replace it with is only 3 seconds long, the app should not allow you to replace it. If you instead want to try to replace it with a clip that is 8 seconds long, you should be able to do so, and at any time you should be able to easily adjust the range of the clip you are trying to replace it with. e,g you can show from seconds 0 to 5 seconds, or from 3 to 8 seconds. sliding window type of selection. in which you have to select a range that matches the duration of the clip you are trying to replace it with.`
 
 Edit and customize the text overlays that appear on top of clips,
 
@@ -46,3 +46,15 @@ Export the updated reel in any video format needed.
 This tool would dramatically accelerate social video production by saving editors from manual timeline rebuilding, rebuilding text timing, and guessing placements — effectively turning a flat final video into a live, configurable template without having to manually recreate it from scratch.
 
 This app can be sumarized as a video template extractor tool / reverse engineering tool for video files.
+
+This app should be kept simple and easy to use, it should focus on practicality and ease of use, it should not be a complex tool that requires a lot of knowledge to use. Let's avoid unnecessary features, no color filters, no color grading. no audio editing features.
+
+The app is essentially a minimal video editor, with a smart reverse engineering feature to accelerate video production.
+
+The main challenge of this app is to reverse engineer a final edited video file to create an editable template project. We might need some sort of computer vision algorithms, maybe even machine learning or IA implementation.
+
+Howeer... i strongly believe that keeping the code solution as simple as possible is the best way to go. i am positive we can create a simple and effective solution for this problem. let's avoid unnecessary complexity.
+
+Perhaps there are already tools out there that we can integrate into this project that will facilitate the reverse engineering process.
+
+Let's break this problem into small digestible chunks and solve it step by step. For example... we may focus on simply detecting the video clips present in the provided video file first, start and end times only of each clip. and adding this to a timeline.
